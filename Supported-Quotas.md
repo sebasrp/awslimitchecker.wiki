@@ -29,6 +29,15 @@ For more information about the quotas (and the ones that could be added), please
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon ElastiCache endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/elasticache-service.html#limits_elasticache)
 
+# Elastic Load Balancing
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Application Load Balancers per Region | | X |
+
+
+For more information about the quotas (and the ones that could be added), please go to [Elastic Load Balancing endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/elb.html#limits_elastic_load_balancer)
+
 # Kinesis
 
 | Quota Name   | Service Quotas   |  API  |
