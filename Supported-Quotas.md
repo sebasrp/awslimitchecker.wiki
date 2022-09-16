@@ -20,6 +20,15 @@ For more information about the quotas (and the ones that could be added), please
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon Elastic Kubernetes Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/eks.html#limits_eks)
 
+# ElastiCache
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Nodes per Region | X | |
+
+
+For more information about the quotas (and the ones that could be added), please go to [Amazon ElastiCache endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/elasticache-service.html#limits_elasticache)
+
 # Kinesis
 
 | Quota Name   | Service Quotas   |  API  |
