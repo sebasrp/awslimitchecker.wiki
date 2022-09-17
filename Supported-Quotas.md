@@ -68,3 +68,10 @@ For more information about the quotas (and the ones that could be added), please
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon Simple Storage Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/s3.html#limits_s3)
 
+# SNS
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Topics per Account | X | |
+
+For more information about the quotas (and the ones that could be added), please go to [Amazon Simple Notification Service endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/sns.html#limits_sns)
