@@ -1,5 +1,3 @@
-# Development
-
 Any and all contributions to awslimitchecker are welcome.
 
 ## Pull requests
