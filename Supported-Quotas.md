@@ -40,6 +40,19 @@ For more information about the quotas (and the ones that could be added), please
 
 For more information about the quotas (and the ones that could be added), please go to [Elastic Load Balancing endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/elb.html#limits_elastic_load_balancer)
 
+# IAM
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Roles per Account | | X |
+| Users per Account | | X |
+| Groups per Account | | X |
+| Instance profiles per Account | | X |
+| Policies per Account | | X |
+| Server Certificates per Account | | X |
+
+For more information about the quotas (and the ones that could be added), please go to [IAM and AWS STS quotas, name requirements, and character limits](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_iam-quotas.html#reference_iam-quotas-entities)
+
 # Kinesis
 
 | Quota Name   | Service Quotas   |  API  |
