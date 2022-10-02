@@ -2,6 +2,16 @@ This page lists every quota that is currently supported by awslimitchecker.
 For each quota, we will specify in the corresponding column whether the quota information is retrieve from service quotas or directly from the Service's API.
 If the information is available in the Service API, the information will take precedence/override over the one retrieved from service quotas.
 
+# Autoscaling
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Auto Scaling groups per region |  |X|
+| Launch configurations per region |  |X|
+
+For more information about the quotas (and the ones that could be added), please go to [Amazon EC2 Auto Scaling endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/as.html#limits_autoscaling)
+
+
 # DynamoDB
 
 | Quota Name   | Service Quotas   |  API  |
