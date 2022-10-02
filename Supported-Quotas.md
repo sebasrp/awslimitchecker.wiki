@@ -45,6 +45,10 @@ For more information about the quotas (and the ones that could be added), please
 | Quota Name   | Service Quotas   |  API  |
 | :----------- | :--------------: | :---: |
 | Snapshots per Region |X| |
+| IOPS for Provisioned IOPS SSD (io1) volumes |X| |
+| Storage for Provisioned IOPS SSD (io1) volumes, in TiB |X| |
+| IOPS for Provisioned IOPS SSD (io2) volumes |X| |
+| Storage for Provisioned IOPS SSD (io2) volumes, in TiB |X| |
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon Elastic Block Store endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/ebs-service.html#limits_ebs)
 
