@@ -31,7 +31,6 @@ For more information about the quotas (and the ones that could be added), please
 
 For more information about the quotas (and the ones that could be added), please go to [AWS CloudFormation endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/cfn.html#limits_cloudformation)
 
-
 # DynamoDB
 
 | Quota Name   | Service Quotas   |  API  |
@@ -39,6 +38,15 @@ For more information about the quotas (and the ones that could be added), please
 | Maximum number of tables| X | |
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon DynamoDB endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/ddb.html#limits_dynamodb)
+
+
+# EBS
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Snapshots per Region |X| |
+
+For more information about the quotas (and the ones that could be added), please go to [Amazon Elastic Block Store endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/ebs-service.html#limits_ebs)
 
 
 # EKS
