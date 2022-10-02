@@ -12,7 +12,6 @@ If the information is available in the Service API, the information will take pr
 
 For more information about the quotas (and the ones that could be added), please go to [AWS Certificate Manager endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/acm.html#limits_acm)
 
-
 # Autoscaling
 
 | Quota Name   | Service Quotas   |  API  |
@@ -21,6 +20,16 @@ For more information about the quotas (and the ones that could be added), please
 | Launch configurations per region |  |X|
 
 For more information about the quotas (and the ones that could be added), please go to [Amazon EC2 Auto Scaling endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/as.html#limits_autoscaling)
+
+
+# Cloudformation
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| Stack count |X| |
+
+
+For more information about the quotas (and the ones that could be added), please go to [AWS CloudFormation endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/cfn.html#limits_cloudformation)
 
 
 # DynamoDB
