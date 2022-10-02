@@ -2,6 +2,17 @@ This page lists every quota that is currently supported by awslimitchecker.
 For each quota, we will specify in the corresponding column whether the quota information is retrieve from service quotas or directly from the Service's API.
 If the information is available in the Service API, the information will take precedence/override over the one retrieved from service quotas.
 
+
+# Acm (AWS Certificate Manager)
+
+| Quota Name   | Service Quotas   |  API  |
+| :----------- | :--------------: | :---: |
+| ACM certificates |X| |
+
+
+For more information about the quotas (and the ones that could be added), please go to [AWS Certificate Manager endpoints and quotas](https://docs.aws.amazon.com/general/latest/gr/acm.html#limits_acm)
+
+
 # Autoscaling
 
 | Quota Name   | Service Quotas   |  API  |
